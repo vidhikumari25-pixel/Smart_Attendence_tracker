@@ -1,0 +1,11 @@
+SMART ATTENDANCE TRACKER - SUMMARY
+--------------------------------------
+Total Records: 120
+Total Students: 8
+Mean Attendance: 80.00%
+Median Attendance: 86.67%
+Std Deviation: 14.91%
+Defaulters (<75%): 3
+  - CS103 (Rohan Gupta): 73.33%
+  - CS107 (Vihaan Joshi): 60.00%
+  - CS105 (Kabir Patel): 53.33%
